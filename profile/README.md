@@ -19,7 +19,7 @@ We focus on automated defect discovery, security assurance, and verification for
 
 ## Selected Publications
 
-- **TrapFuzz**: *Understanding and Detecting Recovery Failure Issues in Multi-Trap Mechanisms of CPUs* — Yuanliang Chen, Xudong Zhang, Zehong Yu, Zhen Yan, Fuchen Ma, Yu Jiang. **ASPLOS 2027**.
+- **TrapFuzz**: *Understanding and Detecting Recovery Failure Issues in Multi-Trap Mechanisms of CPUs* — Yuanliang Chen, Xudong Zhang, Zehong Yu, Zhen Yan, Fuchen Ma, Yu Jiang. **ASPLOS 2027** ([DOI](https://doi.org/10.1145/3845814.3850036) · [PDF](http://www.wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_27/TrapFuzz_ASPLOS2027.pdf)).
 - **DRVFuzz**: *Data-Sensitive RISC-V CPU Fuzzing* — Zehong Yu, Yuanliang Chen, Zhen Yan, Xudong Zhang, Zhensheng Xian, Yu Jiang. **USENIX Security 2026** ([Paper](https://www.usenix.org/conference/usenixsecurity26/presentation/yu-zehong) · [PDF](http://www.wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_26/DRVFuzz.pdf)).
 - **RISCSmith**: *Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis* — Xudong Zhang, Yuanliang Chen, Zehong Yu, Zhen Yan, Fuchen Ma, Dalong Shi, Yu Jiang. **DAC 2026** ([DOI](https://dl.acm.org/doi/10.1145/3770743.3803916)).
 

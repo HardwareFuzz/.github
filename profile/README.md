@@ -1,24 +1,27 @@
 # HardwareFuzz
 
-**HardwareFuzz** builds open-source instruction modeling, differential fuzzing, and automated bug-localization tooling for processor and accelerator verification (RISC-V and beyond).
+**HardwareFuzz** is the **Hardware Security Group** of [**WingTecher Lab**](http://www.wingtecher.com/en/index.html) (Software System Security Assurance Group), affiliated with the School of Software, **Tsinghua University**.
 
-## Flagship Repositories
+We focus on automated defect discovery, security assurance, and verification for modern hardware and architecture-level systems—spanning **CPUs (RISC-V, ARM)**, **GPUs and accelerators**, and **hardware/ISA simulators**.
 
-| Repository | Description | License |
+## Research Focus
+
+- **ISA & Instruction Modeling**: Automated, specification-driven instruction modeling and constraint-aware test program synthesis.
+- **Hardware & Simulator Fuzzing**: Differential fuzzing, multi-hart / multi-core testing, and trap/microarchitectural bug localization across RTL designs and reference models.
+- **Hardware–Software Co-Verification**: End-to-end verification across toolchains, simulators, and silicon implementations.
+
+## Selected Open-Source Projects
+
+| Project | Focus | License |
 | --- | --- | --- |
-| [**riscv_fuzz_test**](https://github.com/HardwareFuzz/riscv_fuzz_test) | **RISCSmith (DAC 2026)** — RISC-V CPU fuzzing framework with constrained testcase generation, on-the-fly differential analysis, automated reduction, and core plugins. | `AGPL-3.0-only` |
-| [**riscv-instruction-crates**](https://github.com/HardwareFuzz/riscv-instruction-crates) | Strongly-typed RV32/RV64 Rust instruction models, assembly round-tripping, and constrained random / multi-hart fragment generators derived from RISC-V Unified DB. | `AGPL-3.0-only` |
+| [**riscv_fuzz_test**](https://github.com/HardwareFuzz/riscv_fuzz_test) | RISCSmith RISC-V CPU differential fuzzing framework & core adapters | `AGPL-3.0-only` |
+| [**riscv-instruction-crates**](https://github.com/HardwareFuzz/riscv-instruction-crates) | Typed RV32/RV64 instruction models & generators from RISC-V Unified DB | `AGPL-3.0-only` |
 
-## Publication
+## Selected Publications
 
-If you use our tools or instruction models in academic work, please cite our **DAC 2026** paper:
+- **TrapFuzz**: *Understanding and Detecting Recovery Failure Issues in Multi-Trap Mechanisms of CPUs* — Yuanliang Chen, Xudong Zhang, Zehong Yu, Zhen Yan, Fuchen Ma, Yu Jiang. **ASPLOS 2027**.
+- **RISCSmith**: *Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis* — Xudong Zhang, Yuanliang Chen, Zehong Yu, Zhen Yan, Fuchen Ma, Dalong Shi, Yu Jiang. **DAC 2026** ([DOI](https://dl.acm.org/doi/10.1145/3770743.3803916)).
 
-> Xudong Zhang, Yuanliang Chen, Zehong Yu, Zhen Yan, Fuchen Ma, Dalong Shi, and Yu Jiang.
-> **RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis.**
-> *Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC '26)*, pp. 1–7, July 2026.
-> DOI: [10.1145/3770743.3803916](https://dl.acm.org/doi/10.1145/3770743.3803916)
+## Connect & Join Us
 
-## Licensing & Contact
-
-Our flagship repositories are released under **AGPL-3.0-only**.
-For bug reports, academic collaboration, or commercial licensing inquiries, please open an issue in the relevant repository.
+Learn more about our lab, team, and openings for interns, graduate students, and postdocs at [**wingtecher.com**](http://www.wingtecher.com/en/index.html). For bug reports, academic collaboration, or commercial licensing inquiries, feel free to open an issue in the relevant repository.
